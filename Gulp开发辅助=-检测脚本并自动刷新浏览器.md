@@ -23,25 +23,6 @@ npm install gulp -g
   "author": "Lyy",
   "license": "ISC",
   "devDependencies": {
-    "browser-sync": "^2.13.0",
-    "events": "^1.1.1",
-    "fs": "0.0.2",
-    "globule": "^1.0.0",
-    "gulp": "^3.9.1",
-    "gulp-compass": "^2.1.0",
-    "gulp-csslint": "^0.3.1",
-    "gulp-jshint": "^2.0.1",
-    "gulp-less": "^3.1.0",
-    "gulp-plumber": "^1.1.0",
-    "gulp-postcss": "^6.1.1",
-    "gulp-util": "^3.0.7",
-    "gulp-watch": "^4.3.8",
-    "jshint": "^2.9.2",
-    "jshint-stylish": "^2.2.0",
-    "path": "^0.12.7",
-    "postcss-reporter": "^1.4.1",
-    "stylelint": "^7.0.3",
-    "util": "^0.10.3"
   }
 }
 ```    
