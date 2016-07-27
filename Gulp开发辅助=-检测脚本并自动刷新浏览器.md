@@ -260,7 +260,7 @@ function lintCsS(path) {
 }
 
 ```    
-###安装gulp插件   
+##安装gulp插件   
 打开命令行并定位到项目根目录下执行安装gulp插件命令    
 ```
 cd 【项目根目录路径】
@@ -269,7 +269,8 @@ cd 【项目根目录路径】
 ```
 npm install --save-dev gulp gulp-compass gulp-csslint gulp-jshint gulp-less gulp-plumber gulp-postcss gulp-util gulp-watch jshint jshint-stylish path postcss-reporter stylelint browser-sync events fs globule util
 ```
-###配置项目信息    
+##修改配置项目信息    
+gulpfile.js=>gulpConfg    
 ```
 var gulpConfg = {
     host: "http://gulpdemo/",
