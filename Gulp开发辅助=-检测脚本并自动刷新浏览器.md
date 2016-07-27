@@ -259,7 +259,11 @@ function lintCsS(path) {
         .pipe(postcss(processors));
 }
 
-```    
+```   
+###startWatch.cmd 启动监视脚本    
+```
+gulp watchPro
+```     
 ##安装gulp插件   
 打开命令行并定位到项目根目录下执行安装gulp插件命令    
 ```
@@ -279,10 +283,6 @@ var gulpConfg = {
     htmlPaths: ["Views\\**\\*"]
 }
 ```
-###startWatch.cmd 启动监视脚本    
-```
-gulp watchPro
-```    
 #配置说明
 ##gulpfile.js=>gulpConfg    
 ###`gulpConfg.host`    
